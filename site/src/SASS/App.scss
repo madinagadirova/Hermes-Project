@@ -1,0 +1,1326 @@
+@import "_color";
+@import "_defaults";
+
+// header home container start
+.header-container {
+    width: 100%;
+    height: 100vh;
+    background-image: linear-gradient(0deg, #00000026, #00000026), url(https://images01.nicepage.com/a1389d7bc73adea1e1c1fb7e/d2322952c821563c9989f1aa/pexels-photo-3136673.jpeg);
+    background-size: cover;
+    background-position: 50% 50%;
+    object-fit: cover;
+    text-align: center;
+    color: #fff;
+
+    .site-logo-container {
+        width: 100%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 250px 0 0;
+
+        h1 {
+            font-size: 60px;
+            padding: 10px 0;
+        }
+    }
+
+    p {
+        font-size: 22px;
+        padding: 20px;
+        width: 76%;
+        margin: auto;
+    }
+
+    h5 {
+        font-size: 18px;
+        width: 72%;
+        margin: auto;
+    }
+
+    img {
+        width: 4%;
+        margin: 50px;
+        opacity: 0.6;
+    }
+}
+
+// header home container end
+
+
+// header-home-home-container start
+.header-about-container {
+    text-align: center;
+    width: 100%;
+    height: 500px;
+    background: url("https://pimlicogroup.com/wp-content/uploads/2023/02/cap-rates-real-estate-business.png");
+    background-size: cover;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+    background-position: 100% 30%;
+
+    h1 {
+        padding: 50px;
+        font-size: 60px;
+        color: white;
+        font-weight: 700;
+    }
+
+    p {
+        width: 50%;
+        margin: auto;
+        font-size: 22px;
+        color: white;
+    }
+
+    // Media queries for responsiveness
+    @media (max-width: 1200px) {
+        background-position: 100% 40%;
+
+        h1 {
+            font-size: 50px;
+            padding: 40px;
+        }
+
+        p {
+            width: 70%;
+            font-size: 20px;
+        }
+    }
+
+    @media (max-width: 768px) {
+        background-position: 100% 50%;
+
+        h1 {
+            font-size: 40px;
+            padding: 30px;
+        }
+
+        p {
+            width: 80%;
+            font-size: 18px;
+        }
+    }
+
+    @media (max-width: 480px) {
+        background-position: 100% 60%;
+
+        h1 {
+            font-size: 30px;
+            padding: 20px;
+        }
+
+        p {
+            width: 90%;
+            font-size: 16px;
+        }
+    }
+}
+// header-home-home-container end
+
+
+// header-home-info-container start
+.info-container {
+    width: 100%;
+    display: flex;
+    margin: 60px;
+
+    div {
+        width: 50%;
+
+        p {
+            padding: 20px;
+            font-size: 20px;
+            line-height: 1.8;
+        }
+
+        h2 {
+            padding: 20px;
+            font-size: 30px;
+            color: #757477;
+        }
+
+        hr {
+            width: 78%;
+            margin-left: 20px;
+        }
+    }
+
+    img {
+        width: 45%;
+        margin-top: 100px;
+
+        &:first-child {
+            height: 200px;
+        }
+    }
+
+    .car-photo-container {
+        border-radius: 20px;
+
+        img {
+            padding: 10px;
+            border-radius: 30px;
+        }
+    }
+
+    // Media queries for responsiveness
+    @media (max-width: 1200px) {
+        flex-direction: column;
+        margin: 40px;
+
+        div {
+            width: 100%;
+            padding: 10px;
+
+            h2 {
+                font-size: 28px;
+            }
+
+            p {
+                font-size: 18px;
+            }
+
+            hr {
+                width: 90%;
+            }
+        }
+
+        img {
+            width: 80%;
+            margin-top: 50px;
+        }
+    }
+
+    @media (max-width: 768px) {
+        div {
+            h2 {
+                font-size: 24px;
+            }
+
+            p {
+                font-size: 16px;
+            }
+
+            hr {
+                width: 85%;
+            }
+        }
+
+        img {
+            width: 90%;
+        }
+    }
+
+    @media (max-width: 480px) {
+        div {
+            h2 {
+                font-size: 20px;
+            }
+
+            p {
+                font-size: 14px;
+            }
+
+            hr {
+                width: 100%;
+            }
+        }
+
+        img {
+            width: 100%;
+        }
+    }
+}
+
+// header-home-info-container start
+
+
+// main-home-container-start
+.main-container {
+    width: 80%;
+    margin: 50px auto;
+    background-color: rgba(0, 0, 0, 0.596);
+    color: white;
+    text-align: center;
+    display: flex;
+    flex-wrap: wrap;
+    border-radius: 20px;
+    box-shadow: 2px 10px 20px rgb(179, 177, 177);
+
+    .main-info {
+        width: 50%;
+        display: flex;
+        flex-wrap: wrap;
+    }
+
+    img {
+        width: 50%;
+        border-top-left-radius: 20px;
+        border-bottom-left-radius: 20px;
+    }
+
+    h2 {
+        font-size: 36px;
+        margin-top: 60px;
+        width: 100%;
+        text-align: center;
+    }
+
+    // Media queries for responsiveness
+    @media (max-width: 1200px) {
+        flex-direction: column;
+        width: 90%;
+
+        .main-info {
+            width: 100%;
+        }
+
+        img {
+            width: 100%;
+            border-radius: 20px 20px 0 0; // Full-width with top border-radius
+        }
+
+        h2 {
+            font-size: 32px;
+            margin-top: 30px;
+        }
+    }
+
+    @media (max-width: 768px) {
+        width: 95%;
+
+        h2 {
+            font-size: 28px;
+        }
+
+        img {
+            border-radius: 20px;
+            margin-bottom: 20px; // Add space between image and content
+        }
+    }
+
+    @media (max-width: 480px) {
+        width: 100%;
+
+        h2 {
+            font-size: 24px;
+        }
+
+        img {
+            width: 100%;
+            margin-bottom: 10px;
+        }
+    }
+}
+
+// main-home-container end
+
+
+// main -person-home container start
+.person-container {
+    width: 50%;
+    margin-top: -90px;
+
+    img {
+        width: 20%;
+        border-radius: 50%;
+        border: 4px solid white
+    }
+
+    ;
+
+    h4 {
+        font-size: 25px;
+        padding: 20px;
+    }
+
+    p {
+        color: #2d2b31;
+        font-size: 20px;
+    }
+}
+// main -person-home container end
+
+// partners-container start
+.header-partners-container {
+    width: 100%;
+    margin: 20px auto;
+    text-align: center;
+
+    .headerinfo {
+        background: url("https://clcl.lk/wp-content/uploads/2018/10/Corporate-Info.jpg");
+        background-size: contain;
+        background-attachment: fixed;
+        background-repeat: no-repeat;
+
+        h1 {
+            width: 100%;
+            padding: 100px 350px;
+            font-size: 60px;
+            font-weight: 700;
+            color: #edecf0;
+
+        }
+    }
+
+    .partners-img {
+        width: 95%;
+        display: flex;
+        flex-wrap: wrap;
+        margin: 20px auto;
+        margin-right: 10px;
+
+        img {
+            width: 300px;
+            height: 200px;
+            border-radius: 20px;
+            border: 1px solid #9b99a05d;
+            margin: 20px;
+            box-shadow: 4px 2px 20px #bebec0;
+            cursor: pointer;
+            transition: transform 0.3s ease;
+
+            &:hover {
+                transform: scale(1.1);
+            }
+        }
+    }
+}
+//partners-container start
+
+// logo-layout-site-container staRT
+.header-area {
+    padding: 20px 0;
+    width: 100%;
+}
+
+
+
+// logo-layout-site-container staRT
+
+.header {
+    background: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 1rem 2%;
+    width: 90%;
+    margin: auto;
+
+    img {
+        width: 14rem;
+    }
+
+    .navbar {
+        a {
+            font-size: 1.3rem;
+            margin: 0 1rem;
+            color: #666464;
+
+            &:hover {
+                color: #3A9CA4;
+            }
+        }
+    }
+}
+
+#login_btn i {
+    font-size: 2.5rem;
+    color: #413f3f;
+    cursor: pointer;
+    display: none;
+}
+
+#menu_btn {
+    font-size: 2.5rem;
+    color: #474545;
+    cursor: pointer;
+    display: none;
+}
+
+.header.active {
+    box-shadow: 1px 1px 20px rgb(216, 215, 215);
+    padding: 2rem 9%;
+}
+
+@media (max-width: 991px) {
+    html {
+        font-size: 55%;
+    }
+
+    .header {
+        padding: 2rem;
+    }
+}
+
+@media (max-width: 768px) {
+    .header {
+        display: flex;
+        flex-wrap: wrap;
+
+        #menu_btn {
+            display: inline-block;
+        }
+
+        .navbar {
+            background-color: #fff;
+            border-top: 1px solid #525151;
+            clip-path: polygon(0 0, 100% 0, 100% 0, 0 0);
+            transition: clip-path 0.3s ease;  // Added smooth transition for the menu
+
+            a {
+                display: block;
+                margin: 2rem;
+                font-size: 2rem;
+            }
+        }
+    }
+
+    .header .navbar.active {
+        clip-path: polygon(0 0, 100% 0, 100% 100%, 0 100%);
+    }
+
+    #menu_btn.fa-times {
+        transform: rotate(180deg);
+        transition: transform 0.3s ease;  // Added transition for the rotation effect
+    }
+}
+
+@media (max-width: 450px) {
+    html {
+        font-size: 50%;
+    }
+}
+
+
+// header-carusel-partners container start
+.partners-icon-container {
+    overflow: hidden;
+    margin: 20px auto;
+    border: 1px solid rgba(122, 116, 116, 0.096);
+    position: relative;
+    width: 100%;
+    height: 150px;
+    text-align: center;
+
+    h3 {
+        padding: 10px;
+        color: #999999;
+    }
+
+    .carousel-track {
+        display: flex;
+        width: 100%;
+        animation: scroll 15s linear infinite;
+
+        .carousel-slide {
+            min-width: 150px; // Adjust width based on your logo size
+            padding: 10px;
+            box-sizing: border-box;
+
+            img {
+                width: 70%;
+                height: 100px;
+                display: block;
+            }
+        }
+    }
+
+    @keyframes scroll {
+        0% {
+            transform: translateX(100%);
+        }
+
+        100% {
+            transform: translateX(-100%);
+        }
+    }
+}
+
+// header-carusel-partners container end
+
+hr{
+    width: 90%;
+    color: #999999;
+ margin: 10px auto;
+}
+
+// footer-container-start
+.footer-container {
+
+    .footer-area {
+        padding: 48px 72px 18px;
+
+        .footer-top {
+            .footer-logo {
+                img {
+                    width: 150px;
+                    height: 40px;
+                }
+            }
+
+            .top-content {
+                margin: 28px 0 60px;
+
+                p {
+                    color: #5c5a5a;
+                    font-size: 16px;
+                    font-style: normal;
+                    font-weight: 500;
+                    line-height: normal;
+                }
+            }
+
+            .footer-widget {
+                .footer-widget-title {
+                    font-size: 16px !important;
+                    font-style: normal;
+                    font-weight: 600;
+                    line-height: normal;
+                    text-transform: capitalize;
+                    margin-bottom: 24px;
+                }
+
+                .footer-links {
+                    li {
+                        margin-bottom: 20px;
+
+                        &:last-child {
+                            margin-bottom: 0;
+                        }
+
+                        a {
+                            color: black;
+                            font-size: 16px;
+                            font-style: normal;
+                            font-weight: 400;
+                            line-height: normal;
+                            text-transform: capitalize;
+
+                            &:hover {
+                                color: #545454;
+                            }
+                        }
+                    }
+                }
+            }
+
+            .footer-contact {
+                .footer-contact-list {
+                    li {
+                        margin-bottom: 23px;
+
+                        a {
+                            overflow: hidden;
+                            color: #545454;
+                            text-overflow: ellipsis;
+
+                            font-size: 16px;
+                            font-style: normal;
+                            font-weight: 500;
+                            line-height: normal;
+
+                            &:hover {
+                                color: #545454;
+                            }
+                        }
+
+                        img {
+                            width: 36px;
+                            padding-right: 12px;
+                        }
+                    }
+                }
+            }
+        }
+
+        .footer-bottom {
+            padding: 24px 0;
+            margin-top: 53px;
+            border-top: 1px solid #E0E0E0;
+            text-align: center;
+
+            .copyright {
+
+                span,
+                p {
+                    color: #4B5768;
+                    text-align: center;
+                    font-size: 16px;
+                    font-style: normal;
+                    font-weight: 400;
+                    line-height: normal;
+                }
+
+                p {
+                    margin-top: 10px;
+
+                    a {
+                        color: black;
+                    }
+                }
+            }
+        }
+
+        @media only screen and (min-width: 768px) and (max-width: 991px) {
+            padding-top: 60px;
+
+            .footer-top {
+                .top-content {
+                    margin-bottom: 40px;
+                }
+
+                .footer-widget {
+                    margin-bottom: 50px;
+
+                    .footer-widget-title {
+                        font-size: 17px !important;
+                    }
+                }
+
+                .footer-links li {
+                    margin-bottom: 10px;
+                }
+
+                .footer-contact .footer-contact-list li {
+                    margin-bottom: 10px;
+
+                    img {
+                        width: 30px;
+                        padding-right: 10px;
+                    }
+                }
+            }
+
+            .footer-bottom {
+                margin-top: 0;
+            }
+        }
+    }
+
+}
+
+// footer-container-start
+
+
+// contact-container-start
+.header-contact-container {
+    width: 100%;
+
+    .title {
+        text-align: center;
+        width: 100%;
+        background: url(https://cpc.farnell.com/wcsstore/ExtendedSitesCatalogAssetStore/cms/asset/images/europe/cpc/campaigns/buying-guides/buying-guide.webp);
+        background-size: contain;
+        background-attachment: fixed;
+        background-repeat: no-repeat;
+
+        h2 {
+            padding: 50px;
+            font-size: 60px;
+            color: #fff;
+            font-weight: 700;
+        }
+    }
+
+    .contact-area {
+        width: 100%;
+        display: flex;
+        margin: 80px auto 0;
+
+        form {
+            width: 30%;
+            border: 1px solid #bdd3d4;
+            padding: 40px;
+            border-radius: 20px;
+            background-color: #e8eef1;
+            margin: 20px 20px 20px 200px;
+            box-shadow: 4px 5px 20px #a09c9c;
+
+            input {
+                box-shadow: none;
+                background-color: #ccd8e7;
+            }
+
+            textarea {
+                background-color: #ccd8e7;
+                border: 1px solid #bdd3d4;
+                border-radius: 10px;
+                margin: 10px 0;
+                padding: 10px;
+            }
+
+            button {
+                padding: 8px 70px;
+                border: 3px solid #899091;
+                border-radius: 10px;
+                font-size: 18px;
+                background-color: #abb7c5;
+                transition: 0.3s;
+                letter-spacing: 2px;
+                text-transform: uppercase;
+                font-weight: 600;
+                color: #757477;
+                cursor: pointer;
+
+                &:hover {
+                    background-color: #cdd9e7;
+                }
+            }
+        }
+
+        .contact-container {
+            width: 40%;
+            margin: 80px 100px;
+
+            h3 {
+                font-size: 30px;
+                height: 40px;
+                color: #696868;
+            }
+
+            p {
+                margin-bottom: 50px;
+                color: #545454;
+                font-size: 18px;
+
+                a {
+                    color: #545454;
+                }
+            }
+        }
+    }
+}
+
+// contact-container-end
+
+// statement-container start
+.header-statement{
+    text-align: center;
+    width: 100%;
+    background: url("https://www.dpm.com.au/wp-content/uploads/elementor/thumbs/Calculator-Paperwork-scaled-p41pbujvmcp5vu9nglktc1jyyvjojp6q9bbwohoe0e.jpg");
+    background-size: contain;
+background-attachment: fixed;
+    background-repeat: no-repeat;
+    h1{
+        padding: 50px;
+        font-size: 60px;
+        color: white;
+        font-weight: 700;
+    }
+    
+}
+// statement-container start
+.header-statement-container{
+    .lp-card {
+        width: 80%;
+        margin: 30px;
+        background: linear-gradient(89.93deg, rgba(204, 25, 60, 0) 8.57%, #055e8733 91.06%);
+        position: relative;
+        z-index: 1;
+        padding: 30px;
+        display: flex;
+        align-items: center;
+        h3{
+            padding: 10px 0;
+            color: #5c5a5a;
+        }      
+        .button{
+            width: 20%;
+            display: flex;
+            flex-wrap: wrap;
+            button{
+                padding: 6px 50px;
+                border: 2px solid #5c5a5a98;
+                border-radius: 10px;
+                font-size: 20px;
+                font-weight: 600;
+                letter-spacing: 1.6px;
+                text-transform: uppercase;
+                background-color:#9b98b8cc;
+                color: #665f5f;
+            }
+        }
+    }
+.button-container{
+    button{
+        padding: 5px 50px ;
+        border-radius: 10px;
+        font-size: 18px;
+        background-color: #10979733;
+        border: 2px solid gray;
+        transition: .4s;
+        color: #777474;
+        &:hover{
+            background-color: #2a989eaf;;
+        }
+    }
+}
+}
+
+// news container start 
+.news-container{
+    margin: 30px auto;
+    img{
+        width: 80%;
+    }
+   .new{
+    width: 100%;
+    height: 180px;
+    text-align: center;
+    background: url("https://eleks.com/wp-content/uploads/russman-case-image.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    color: white;
+    h1{
+        font-size: 70px;
+        margin-top: 30px;
+        height: 100px;
+    }
+   }
+   .first_container_news {
+    width: 70%;
+    margin: auto;
+   
+  .first-news-container{
+    img{
+        width: 300px;
+    }
+  }
+    h6{
+        margin-top: 20px;
+        height: 20px;
+    }
+   .logo{
+    width: 40%;
+    float: left;
+    border-radius: 10px;
+    box-shadow: 1px 1px 20px rgba(128, 128, 128, 0.404);
+   }
+   p{
+ float: right;
+ line-height: 1.5;
+ font-size: 19px;
+   }
+    h1{
+        width: 100%;
+        font-size: 30px;
+        padding: 40px 0;
+    }
+    .report{
+        width: 100%;
+        display: flex;
+        gap: 10px;
+        cursor: pointer;
+    }
+   }
+ .persons{
+    margin-top: 20px;
+    margin-bottom: 30px;
+    width: 100%;
+    display: flex;
+    gap: 30px;
+    flex-wrap: wrap;
+    h5{
+        padding: 3px 10px;
+        padding-top: 2px;
+        background-color: #dbdada;
+        border-radius: 10px;
+    }
+ }
+ .second-container-news{
+    width: 70%;
+    margin: 25px auto;
+    p{ line-height: 1.5;
+        font-size: 19px;}
+        .persons{
+            margin-top: 20px;
+            margin-bottom: 30px;
+            width: 100%;
+            display: flex;
+            gap: 30px;
+            flex-wrap: wrap;
+            h5{
+                padding: 3px 10px;
+                padding-top: 2px;
+                background-color: #dbdada;
+                border-radius: 10px;
+            }
+         }
+        h6{
+            margin-bottom: 20px;
+            height: 20px;
+        }
+ }
+}
+hr{
+    width: 70%;
+}
+
+.all_blogs-area {
+    margin:auto;
+    background-color: rgb(252, 252, 252);
+
+    padding-top: 50px;
+    
+} 
+
+.news-container{
+    width: 100%;
+    height: 100vh;
+
+}
+
+
+  .all_blogs-area .blog-card .blog-card-img img {
+    border-radius: 5px;
+    // height: 260px;
+    width: 100%;
+
+  }
+  .all_blogs-area .blog-card .blog-content .date {
+    margin-top: 32px;
+    font-size: 16px;
+    font-weight: 500;
+    line-height: 21px;
+  }
+  .all_blogs-area .blog-card .blog-content .blog-content-title a {
+    margin: 12px 0;
+    font-weight: 600;
+    line-height: 28px;
+    color: #1D2939;
+  }
+  .all_blogs-area .blog-card .blog-content .blog-content-title a:hover {
+    color: rgba(94, 13, 13, 0.719);
+  }
+  .all_blogs-area .blog-card .blog-content .subtitle {
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 24px;
+  }
+  .all_blogs-area .pagination {
+    margin-top: 64px;
+  }
+  .all_blogs-area .pagination .page-item a.page-link {
+    width: 40px;
+    height: 40px;
+    text-align: center;
+    color: #1D2939;
+    font-weight: 500;
+  }
+  .all_blogs-area .pagination .page-item a.page-link:focus {
+    box-shadow: none;
+  }
+  
+  /* Blog Details */
+  .blog_details-area {
+    padding: 45px 72px 60px;
+  }
+  .blog_details-area .top {
+    text-align: center;
+  }
+  .blog_details-area .breadcrumbs-menu li {
+    display: inline-block;
+    margin-right: 0;
+    padding-right: 0;
+  }
+  .blog_details-area .breadcrumbs-menu li a {
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 26px;
+  } 
+  .blog_details-area .img-section img {
+    width: 100%;
+    // height: 346px;
+    object-fit: cover;
+  }
+  .blog_details-area .description {
+    position: relative;
+    margin: 60px 0;
+  }
+  .blog_details-area .description p {
+    max-width: 860px;
+    margin: 0 auto;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 26px;
+  }
+  .blog_details-area .social-links {
+    position: absolute;
+    top: 7px;
+    right: 90px;
+  }
+  .blog_details-area .social-links ul li {
+    margin-bottom: 30px;
+  }
+  .blog_details-area .social-links ul li a:hover {
+    color: #7db3a5;
+  }
+  .blog_details-area .bottom .title {
+    margin-bottom: 32px;
+    font-weight: 600;
+    line-height: 66px;
+  }
+  .blog_details-area .bottom .blog-card {
+    margin-bottom: 48px;
+  }
+  .blog_details-area .bottom .blog-card .blog-card-img img {
+    border-radius: 5px;
+  }
+  
+  .blog_details-area .bottom .blog-card .blog-content .date {
+    margin-top: 32px;
+    font-size: 13px;
+    font-weight: 500;
+    line-height: 21px;
+  }
+  .blog_details-area .bottom .blog-card .blog-content-title a {
+    margin: 12px 0;
+    font-weight: 600;
+    line-height: 28px;
+  }
+  .blog_details-area .bottom .blog-card .subtitle {
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 24px;
+  }
+  
+  @media only screen and (min-width: 768px) and (max-width: 991px) {
+    .blog-area .section-head-title {
+      margin-bottom: 40px;
+    }
+    .blog-area .blog-card {
+      margin-bottom: 30px;
+    }
+    .blog-area .blog-card .blog-content-title a {
+      font-size: 18px;
+    }
+    .blog-area .all-blogs-btn a {
+      margin-top: 30px;
+    }
+  
+    .blog-section {
+      padding: 65px 72px;
+    }
+    .blog-section .blog-card.big {
+      margin-bottom: 40px;
+    }
+    .blog-section .recent-blog .blog-card.small {
+      grid-template-columns: auto;
+      grid-row-gap: 24px;
+    }
+  
+    .all_blogs-area {
+      margin: 0 72px 64px;
+    }
+  
+    .blog_details-area .social-links {
+      position: initial;
+    }
+    .blog_details-area .social-links ul li {
+      display: inline-block;
+      margin: 30px 30px 0 0;
+    }
+    .blog_details-area .social-links ul li:last-child {
+      margin-right: 0;
+    }
+  }
+  
+  @media only screen and (max-width: 767px) {
+    .blog-area {
+      padding: 65px 72px;
+    }
+    .blog-area .section-head-title {
+      margin: 10px 0 30px;
+    }
+    .blog-area .blog-card {
+      margin-bottom: 40px;
+    }
+    .blog-area .all-blogs-btn a {
+      letter-spacing: normal;
+      margin-top: 30px;
+    }
+  
+    .blog-section {
+      padding: 65px 72px;
+    }
+    .blog-section .blog-newsletter {
+      margin-bottom: 40px;
+    }
+    .blog-section .recent-blog .blog-card.big {
+      margin-bottom: 40px
+    }
+    .blog-section .recent-blog .blog-card.small {
+      grid-template-columns: auto;
+      grid-row-gap: 24px;
+    }
+    .blog-section .recent-blog .blog-card.small:last-child {
+      margin-bottom: 0;
+    }
+    .blog-section .recent-blog .blog-card.small .blog-card-img {
+      margin-top: 20px;
+    }
+    .blog-section .blog-newsletter .col-auto {
+      width: 100%;
+    }
+    .blog-section .blog-newsletter input {
+      width: 100%;
+    }
+    .blog-section .blog-newsletter button {
+      width: 100%;
+    }
+  
+    .all_blogs-area {
+      margin: 65px 72px;
+    }
+    .all_blogs-area .section-head .title {
+      text-align: center;
+    }
+    .all_blogs-area .blog-card {
+      margin-bottom: 60px;
+    }
+    .all_blogs-area .blog-card .blog-content .date {
+      margin-top: 20px;
+      line-height: normal;
+    }
+    .all_blogs-area .blog-card .blog-content .blog-content-title a {
+      margin: 0;
+    }
+    .all_blogs-area .pagination {
+      margin-top: 40px;
+    }
+  
+     
+    .blog_details-area .section-head .title {
+      line-height: normal;
+    }    
+    .blog_details-area .social-links {
+      position: initial;
+    }
+    .blog_details-area .social-links ul li {
+      display: inline-block;
+      margin: 30px 30px 0 0;
+    }
+    .blog_details-area .social-links ul li:last-child {
+      margin-right: 0;
+    }
+    .blog_details-area .bottom .title h4 {
+      text-align: center;
+    }
+  }
+  @media only screen and (max-width: 576px) {
+    .blog-area {
+      padding: 60px 40px;
+    }
+  
+    .blog-section {
+      padding: 60px 40px;
+    }
+    .blog-section .section-head .title {
+      line-height: normal;
+    }
+    .blog-section .blog-newsletter {
+      display: block;
+    }
+    .blog-section .blog-newsletter .col-auto {
+      width: 100%;
+    }
+    .blog-section .blog-newsletter input {
+      width: 100%;
+    }
+    .blog-section .blog-newsletter button {
+      width: 100%;
+    }
+    .blog-section .recent-blog .blog-card.big .blog-content .summary,
+    .blog-section .recent-blog .blog-card.small .blog-content .summary {
+      font-size: 14px;
+    }
+  
+    .all_blogs-area {
+      margin: 60px 40px;
+    }
+    .all_blogs-area .blog-card .blog-content .subtitle {
+      font-size: 14px;
+    }
+  
+    .blog_details-area {
+      padding: 60px 40px;
+    }
+    .blog_details-area .img-section img {
+      height: 100%;
+    }
+    .blog_details-area .bottom .blog-card .subtitle {
+      font-size: 14px;
+    }
+  }
+  .news{
+    width: 100%;
+    // height: 180px;
+    text-align: center;
+    background: url("https://eleks.com/wp-content/uploads/russman-case-image.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    color: white;
+    h1{
+        font-size: 70px;
+        margin-top: 30px;
+        height: 100px;
+    }}
+.first-news-container{
+    width: 80%;
+    margin:10px 200px;
+       
+    h1{
+        padding: 20px 70px;
+    }
+    h5{
+        padding: 0 0 20px 70px;
+        font-size: 15px;
+        font-weight: 500;
+    }
+    img{
+        width: 80%;
+        margin-left: 70px;
+        height: 470px;
+        border-radius: 10px;
+    }
+    p{
+        width: 80%;
+        margin-top: 30px;
+        margin-left: 70px;
+        line-height: 2;
+        font-size: 20px;
+    }
+    .logo{
+        width: 10%;
+        height: 100px;
+    }
+    .partners  {
+        width: 80%;
+        display: flex;
+        margin-left: 70px;
+        gap: 20px;
+        h5{
+            background-color:#E2E6E5 ;
+            padding: 10px 20px;
+            border-radius: 10px;
+        }
+    }
+}
+.images-container{
+    width: 70%;
+    border-radius: 10px;
+    margin-left: 70px;
+    // height: 640px;
+    img{
+        margin-left: -7.7px;
+        height: 640px;
+        cursor: pointer;
+        
+    }
+      
+  
+}
